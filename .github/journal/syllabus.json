@@ -1,0 +1,2167 @@
+[
+  {
+    "day": 1,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Setting Up My Cybersecurity Study Workspace & GitHub Habit",
+    "slug": "setting-up-my-cybersecurity-study-workspace-gith",
+    "source_ref": "ROadmap.md / DAYs/Day1",
+    "key_points": [
+      "Why documenting daily matters",
+      "Organizing study notes in Markdown",
+      "Git/GitHub workflow basics"
+    ]
+  },
+  {
+    "day": 2,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Legal & Ethical Rules: Scope, Consent, and Authorization",
+    "slug": "legal-ethical-rules-scope-consent-and-authorizat",
+    "source_ref": "Master-Roadmap Tier 0",
+    "key_points": [
+      "Authorized vs unauthorized testing",
+      "Rules of engagement and written scope",
+      "Hacker vs criminal mindset"
+    ]
+  },
+  {
+    "day": 3,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Installing VirtualBox & Setting Up a Safe Home Lab",
+    "slug": "installing-virtualbox-setting-up-a-safe-home-lab",
+    "source_ref": "ROadmap.md Phase 0",
+    "key_points": [
+      "Why VMs protect my host OS",
+      "Host-only vs NAT networking in VirtualBox",
+      "Taking VM snapshots before breaking things"
+    ]
+  },
+  {
+    "day": 4,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Getting Started with Kali Linux in a VM",
+    "slug": "getting-started-with-kali-linux-in-a-vm",
+    "source_ref": "ROadmap.md Phase 0",
+    "key_points": [
+      "Kali Linux layout and default tools",
+      "Updating packages safely",
+      "Basic terminal shortcuts"
+    ]
+  },
+  {
+    "day": 5,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Setting Up Metasploitable2 & Vulnerable Practice Targets",
+    "slug": "setting-up-metasploitable2-vulnerable-practice-t",
+    "source_ref": "Master-Roadmap Tier 0",
+    "key_points": [
+      "What Metasploitable2 is for",
+      "Isolating vulnerable VMs from the internet",
+      "TryHackMe and Hack The Box accounts"
+    ]
+  },
+  {
+    "day": 6,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Note-Taking System: Obsidian, Notion & CherryTree",
+    "slug": "note-taking-system-obsidian-notion-cherrytree",
+    "source_ref": "Master-Roadmap Tier 0",
+    "key_points": [
+      "How to log commands and errors",
+      "Why failed attempts make great notes",
+      "Structuring target folders"
+    ]
+  },
+  {
+    "day": 7,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "What Is Cybersecurity? CIA Triad in Plain English",
+    "slug": "what-is-cybersecurity-cia-triad-in-plain-english",
+    "source_ref": "roadmap basic Stage 3 / interview_qs",
+    "key_points": [
+      "Confidentiality, Integrity, Availability with everyday examples",
+      "How attacks break each pillar"
+    ]
+  },
+  {
+    "day": 8,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Threats, Vulnerabilities, Exploits & Risk Explained",
+    "slug": "threats-vulnerabilities-exploits-risk-explained",
+    "source_ref": "roadmap basic Stage 3 / interview_qs",
+    "key_points": [
+      "Difference between a weakness, a threat, and actual risk",
+      "Real-life analogies like locks and open windows"
+    ]
+  },
+  {
+    "day": 9,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Common Malware Types & How Phishing Actually Works",
+    "slug": "common-malware-types-how-phishing-actually-works",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Virus, worm, trojan, ransomware, spyware",
+      "Why phishing targets humans first"
+    ]
+  },
+  {
+    "day": 10,
+    "phase": "Phase 0: Setup & Ground Rules",
+    "title": "Security Controls & Principle of Least Privilege",
+    "slug": "security-controls-principle-of-least-privilege",
+    "source_ref": "roadmap basic Stage 3 / interview_qs",
+    "key_points": [
+      "Preventive, detective, corrective controls",
+      "Why nobody should run as admin all day"
+    ]
+  },
+  {
+    "day": 11,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "OSI Model Layers 1 to 4 Without the Jargon",
+    "slug": "osi-model-layers-1-to-4-without-the-jargon",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Physical, Data Link, Network, Transport layers",
+      "How data gets wrapped and shipped"
+    ]
+  },
+  {
+    "day": 12,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "OSI Model Layers 5 to 7 & TCP/IP Model Comparison",
+    "slug": "osi-model-layers-5-to-7-tcp-ip-model-comparison",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Session, Presentation, Application layers",
+      "How TCP/IP maps onto OSI"
+    ]
+  },
+  {
+    "day": 13,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "IPv4 Addresses, Public vs Private IPs & NAT",
+    "slug": "ipv4-addresses-public-vs-private-ips-nat",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "Private IP ranges (10.x, 172.16.x, 192.168.x)",
+      "How home routers share one public IP via NAT"
+    ]
+  },
+  {
+    "day": 14,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "Subnetting & CIDR Notation Made Simple",
+    "slug": "subnetting-cidr-notation-made-simple",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "What /24, /16, /8 actually mean",
+      "Calculating usable hosts without getting lost"
+    ]
+  },
+  {
+    "day": 15,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "IPv6 Basics & Why We Need It",
+    "slug": "ipv6-basics-why-we-need-it",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Why IPv4 ran out",
+      "Reading shortened IPv6 addresses"
+    ]
+  },
+  {
+    "day": 16,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "TCP vs UDP & The 3-Way Handshake",
+    "slug": "tcp-vs-udp-the-3-way-handshake",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "SYN, SYN-ACK, ACK explained simply",
+      "When speed (UDP) beats reliability (TCP)"
+    ]
+  },
+  {
+    "day": 17,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "How DNS Turns Names into IP Addresses",
+    "slug": "how-dns-turns-names-into-ip-addresses",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "Recursive vs authoritative lookups",
+      "A, CNAME, MX, TXT records"
+    ]
+  },
+  {
+    "day": 18,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "HTTP vs HTTPS, Status Codes & Headers",
+    "slug": "http-vs-https-status-codes-headers",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "GET vs POST requests",
+      "200, 301, 403, 404, 500 codes",
+      "Cookies and TLS encryption"
+    ]
+  },
+  {
+    "day": 19,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "DHCP, SSH, FTP, SFTP & Telnet Ports",
+    "slug": "dhcp-ssh-ftp-sftp-telnet-ports",
+    "source_ref": "ROadmap.md Phase 1 / DAYs/Day 6 ssh",
+    "key_points": [
+      "How devices get IPs automatically",
+      "Why SSH replaced Telnet and FTP"
+    ]
+  },
+  {
+    "day": 20,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "SMB & RDP: Why Windows Ports Matter So Much",
+    "slug": "smb-rdp-why-windows-ports-matter-so-much",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Port 445 (SMB) file sharing basics",
+      "Port 3389 (RDP) remote desktop risks"
+    ]
+  },
+  {
+    "day": 21,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "Routers, Switches, VLANs, Firewalls & DMZ",
+    "slug": "routers-switches-vlans-firewalls-dmz",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "How switches vs routers forward traffic",
+      "Why companies put public servers in a DMZ"
+    ]
+  },
+  {
+    "day": 22,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "VPNs, Proxies & Zero Trust Networking",
+    "slug": "vpns-proxies-zero-trust-networking",
+    "source_ref": "Master-Roadmap Tier 1",
+    "key_points": [
+      "VPN vs proxy difference",
+      "Why 'never trust, always verify' replaced castle-and-moat"
+    ]
+  },
+  {
+    "day": 23,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "Hands-On with ping, traceroute, ip & ss/netstat",
+    "slug": "hands-on-with-ping-traceroute-ip-ss-netstat",
+    "source_ref": "ROadmap.md Phase 1 / DAYs/Day 5",
+    "key_points": [
+      "Checking connectivity and hops",
+      "Listing open ports and listening services"
+    ]
+  },
+  {
+    "day": 24,
+    "phase": "Phase 1: Networking Foundations",
+    "title": "Packet Capture Basics with tcpdump & Wireshark",
+    "slug": "packet-capture-basics-with-tcpdump-wireshark",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Capturing live traffic",
+      "Filtering HTTP/DNS packets in Wireshark"
+    ]
+  },
+  {
+    "day": 25,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Linux File System Hierarchy: /etc, /var, /tmp, /home",
+    "slug": "linux-file-system-hierarchy-etc-var-tmp-home",
+    "source_ref": "ROadmap.md Phase 1 / DAYs/Day 3",
+    "key_points": [
+      "Where configs, logs, and temp files live",
+      "Why /etc/passwd and /tmp matter in security"
+    ]
+  },
+  {
+    "day": 26,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Everyday Linux Navigation & File Management",
+    "slug": "everyday-linux-navigation-file-management",
+    "source_ref": "DAYs/Day 3 linux basic cmd",
+    "key_points": [
+      "ls, cd, pwd, cp, mv, rm, mkdir, touch, find",
+      "Absolute vs relative paths"
+    ]
+  },
+  {
+    "day": 27,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Linux Permissions: chmod, chown & 755 vs 777",
+    "slug": "linux-permissions-chmod-chown-755-vs-777",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "Read, write, execute bits (rwx)",
+      "Why chmod 777 is dangerous"
+    ]
+  },
+  {
+    "day": 28,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Text Processing in Linux: grep, awk, sed, cat, head, tail",
+    "slug": "text-processing-in-linux-grep-awk-sed-cat-head-t",
+    "source_ref": "DAYs/Day 3 / ROadmap.md Phase 1",
+    "key_points": [
+      "Searching logs with grep",
+      "Extracting columns with awk and sed"
+    ]
+  },
+  {
+    "day": 29,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Managing Processes & Services: ps, top, kill, systemctl",
+    "slug": "managing-processes-services-ps-top-kill-systemct",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Spotting weird running processes",
+      "Starting and stopping systemd services"
+    ]
+  },
+  {
+    "day": 30,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Linux Users, Groups & How sudo Works",
+    "slug": "linux-users-groups-how-sudo-works",
+    "source_ref": "ROadmap.md Phase 1 / interview_qs",
+    "key_points": [
+      "useradd, usermod, passwd",
+      "Reading /etc/sudoers safely"
+    ]
+  },
+  {
+    "day": 31,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "Writing My First Small Bash Automation Scripts",
+    "slug": "writing-my-first-small-bash-automation-scripts",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Variables, loops, if-statements",
+      "Automating a simple ping sweep in bash"
+    ]
+  },
+  {
+    "day": 32,
+    "phase": "Phase 1: Linux Fundamentals",
+    "title": "OverTheWire Bandit Walkthrough Lessons (Levels 0\u201315)",
+    "slug": "overthewire-bandit-walkthrough-lessons-levels-0",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Hidden files, spaces in filenames, SSH keys",
+      "Building terminal confidence"
+    ]
+  },
+  {
+    "day": 33,
+    "phase": "Phase 1: Windows Fundamentals",
+    "title": "Windows Architecture: Registry, Services & Processes",
+    "slug": "windows-architecture-registry-services-processes",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "What the Registry stores",
+      "How Windows services start as SYSTEM"
+    ]
+  },
+  {
+    "day": 34,
+    "phase": "Phase 1: Windows Fundamentals",
+    "title": "Windows CMD Essentials for Troubleshooting & Recon",
+    "slug": "windows-cmd-essentials-for-troubleshooting-recon",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "dir, ipconfig, netstat, tasklist, whoami",
+      "Comparing CMD with Linux terminal"
+    ]
+  },
+  {
+    "day": 35,
+    "phase": "Phase 1: Windows Fundamentals",
+    "title": "PowerShell Basics: Cmdlets, Get-Help & Objects",
+    "slug": "powershell-basics-cmdlets-get-help-objects",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Verb-Noun syntax",
+      "Filtering objects with Where-Object"
+    ]
+  },
+  {
+    "day": 36,
+    "phase": "Phase 1: Windows Fundamentals",
+    "title": "Active Directory Basics: Domains, Trees, Forests & DCs",
+    "slug": "active-directory-basics-domains-trees-forests-dc",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Why companies use Active Directory",
+      "What a Domain Controller actually controls"
+    ]
+  },
+  {
+    "day": 37,
+    "phase": "Phase 1: Windows Fundamentals",
+    "title": "Active Directory Objects: Users, Groups, OUs & GPOs",
+    "slug": "active-directory-objects-users-groups-ous-gpos",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "How Group Policy pushes rules to every PC",
+      "Organizing users cleanly with OUs"
+    ]
+  },
+  {
+    "day": 38,
+    "phase": "Phase 1: Windows Fundamentals",
+    "title": "NTLM vs Kerberos Authentication at a High Level",
+    "slug": "ntlm-vs-kerberos-authentication-at-a-high-level",
+    "source_ref": "ROadmap.md Phase 1",
+    "key_points": [
+      "Challenge-response vs ticket-based login",
+      "Why Kerberos tickets matter later"
+    ]
+  },
+  {
+    "day": 39,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Passive vs Active Reconnaissance: Staying Quiet First",
+    "slug": "passive-vs-active-reconnaissance-staying-quiet-f",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Collecting public info without touching target servers",
+      "Why recon comes before any exploit"
+    ]
+  },
+  {
+    "day": 40,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "WHOIS Lookups, DNS Records & Zone Concepts",
+    "slug": "whois-lookups-dns-records-zone-concepts",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Reading registrar info and name servers",
+      "Using dig and nslookup"
+    ]
+  },
+  {
+    "day": 41,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Google Dorking: Finding Exposed Files & Login Pages",
+    "slug": "google-dorking-finding-exposed-files-login-pages",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "site:, filetype:, inurl:, intitle: operators",
+      "How companies accidentally leak PDFs and configs"
+    ]
+  },
+  {
+    "day": 42,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Search Engine Hacking with Shodan & Censys",
+    "slug": "search-engine-hacking-with-shodan-censys",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "How Shodan indexes internet-facing devices",
+      "Searching banners and open ports ethically"
+    ]
+  },
+  {
+    "day": 43,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Subdomain Enumeration: Sublist3r, Amass & assetfinder",
+    "slug": "subdomain-enumeration-sublist3r-amass-assetfinde",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Why forgotten subdomains are softer targets",
+      "Combining passive subdomain sources"
+    ]
+  },
+  {
+    "day": 44,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Wayback Machine & Hunting Old Hidden Endpoints",
+    "slug": "wayback-machine-hunting-old-hidden-endpoints",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Checking historical URLs and old parameters",
+      "Spotting deprecated admin panels"
+    ]
+  },
+  {
+    "day": 45,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Subdomain Takeover: Dangling CNAMEs Explained",
+    "slug": "subdomain-takeover-dangling-cnames-explained",
+    "source_ref": "Master-Roadmap Tier 2",
+    "key_points": [
+      "What happens when a CNAME points to a deleted cloud app",
+      "How to verify before reporting"
+    ]
+  },
+  {
+    "day": 46,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Nmap Basics: Host Discovery & TCP SYN Scans (-sS)",
+    "slug": "nmap-basics-host-discovery-tcp-syn-scans-ss",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Why half-open SYN scans are fast",
+      "Top 1000 ports vs full -p- scan"
+    ]
+  },
+  {
+    "day": 47,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Nmap Service Versions (-sV), OS Detection (-O) & UDP (-sU)",
+    "slug": "nmap-service-versions-sv-os-detection-o-udp-su",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Banner grabbing to identify software versions",
+      "Why UDP scans take much longer"
+    ]
+  },
+  {
+    "day": 48,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Nmap Scripting Engine (NSE): -sC & Vulnerability Scripts",
+    "slug": "nmap-scripting-engine-nse-sc-vulnerability-scrip",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Running default safe scripts",
+      "Organizing Nmap output with -oA"
+    ]
+  },
+  {
+    "day": 49,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "SMB Enumeration with enum4linux & smbclient",
+    "slug": "smb-enumeration-with-enum4linux-smbclient",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Listing shared folders and null sessions",
+      "Checking read/write share permissions"
+    ]
+  },
+  {
+    "day": 50,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Directory Brute-Forcing with Gobuster, Dirb & Feroxbuster",
+    "slug": "directory-brute-forcing-with-gobuster-dirb-ferox",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Using wordlists to find /admin or /backup",
+      "Filtering noisy 404/403 status codes"
+    ]
+  },
+  {
+    "day": 51,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Fuzzing Endpoints & Parameters with ffuf",
+    "slug": "fuzzing-endpoints-parameters-with-ffuf",
+    "source_ref": "AI Help/roadmap",
+    "key_points": [
+      "How ffuf speeds up web discovery",
+      "Fuzzing extensions like .bak, .php, .txt"
+    ]
+  },
+  {
+    "day": 52,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Vulnerability Scanning Basics: Nikto & Nessus",
+    "slug": "vulnerability-scanning-basics-nikto-nessus",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "What automated scanners catch vs miss",
+      "Why false positives need manual checks"
+    ]
+  },
+  {
+    "day": 53,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "MITRE ATT&CK Framework: Tactics & Technique IDs",
+    "slug": "mitre-att-ck-framework-tactics-technique-ids",
+    "source_ref": "Master-Roadmap Tier 2",
+    "key_points": [
+      "Mapping attacker steps from Initial Access to Impact",
+      "Reading a technique ID like T1558.003"
+    ]
+  },
+  {
+    "day": 54,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Threat Modeling Basics: STRIDE & DREAD",
+    "slug": "threat-modeling-basics-stride-dread",
+    "source_ref": "Master-Roadmap Tier 2",
+    "key_points": [
+      "Spoofing, Tampering, Repudiation, Info Disclosure, DoS, EoP",
+      "Scoring risk in plain business terms"
+    ]
+  },
+  {
+    "day": 55,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Building a Clean 20-Minute Recon Report",
+    "slug": "building-a-clean-20-minute-recon-report",
+    "source_ref": "ROadmap.md Phase 2",
+    "key_points": [
+      "Summarizing open ports, services, and attack surface",
+      "Practicing recon-only discipline on lab boxes"
+    ]
+  },
+  {
+    "day": 56,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Cryptography Basics: Symmetric vs Asymmetric Encryption",
+    "slug": "cryptography-basics-symmetric-vs-asymmetric-encr",
+    "source_ref": "roadmap basic Stage 2 / interview_qs",
+    "key_points": [
+      "Shared secret key (AES) vs public/private keypair (RSA)",
+      "Encryption at rest vs in transit"
+    ]
+  },
+  {
+    "day": 57,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Hashing & Digital Certificates Explained Simply",
+    "slug": "hashing-digital-certificates-explained-simply",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Why hashes are one-way",
+      "How TLS certificates prove a website's identity"
+    ]
+  },
+  {
+    "day": 58,
+    "phase": "Phase 2: Recon & Enumeration",
+    "title": "Week 1\u20133 Checkpoint Review: Networking + Recon Recap",
+    "slug": "week-1-3-checkpoint-review-networking-recon-reca",
+    "source_ref": "ROadmap.md Phase 1-2",
+    "key_points": [
+      "Testing myself on OSI, TCP handshake, Nmap flags, and ATT&CK"
+    ]
+  },
+  {
+    "day": 59,
+    "phase": "Phase 3: Exploitation & Initial Access",
+    "title": "ExploitDB & searchsploit: Finding Public Exploits Safely",
+    "slug": "exploitdb-searchsploit-finding-public-exploits-s",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Searching local exploit mirrors",
+      "Reading exploit code before running it"
+    ]
+  },
+  {
+    "day": 60,
+    "phase": "Phase 3: Exploitation & Initial Access",
+    "title": "Metasploit Framework Core Workflow",
+    "slug": "metasploit-framework-core-workflow",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "search, use, show options, set, exploit",
+      "Understanding modules and workspaces"
+    ]
+  },
+  {
+    "day": 61,
+    "phase": "Phase 3: Exploitation & Initial Access",
+    "title": "Payloads: Reverse Shells vs Bind Shells & Meterpreter",
+    "slug": "payloads-reverse-shells-vs-bind-shells-meterpret",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Why reverse shells bypass inbound firewalls",
+      "Upgrading a dumb shell to a clean TTY"
+    ]
+  },
+  {
+    "day": 62,
+    "phase": "Phase 3: Exploitation & Initial Access",
+    "title": "Attacking Classic Vulnerable Services: FTP, SSH, Samba",
+    "slug": "attacking-classic-vulnerable-services-ftp-ssh-sa",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Anonymous FTP, weak creds, vsftpd 2.3.4",
+      "MS17-010 EternalBlue lessons"
+    ]
+  },
+  {
+    "day": 63,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "OWASP Top 10 Overview: Why Web Apps Are Top Targets",
+    "slug": "owasp-top-10-overview-why-web-apps-are-top-targe",
+    "source_ref": "ROadmap.md Phase 3 / interview_qs",
+    "key_points": [
+      "How browsers, servers, and databases talk",
+      "Authentication vs authorization"
+    ]
+  },
+  {
+    "day": 64,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Burp Suite Setup: Proxy, FoxyProxy & HTTPS Certs",
+    "slug": "burp-suite-setup-proxy-foxyproxy-https-certs",
+    "source_ref": "ROadmap.md Phase 3 / DAYs/day 14",
+    "key_points": [
+      "Intercepting browser traffic on 127.0.0.1:8080",
+      "Setting target scope cleanly"
+    ]
+  },
+  {
+    "day": 65,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Using Burp Repeater & Intruder for Manual Testing",
+    "slug": "using-burp-repeater-intruder-for-manual-testing",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Modifying requests by hand in Repeater",
+      "Understanding Intruder payload positions"
+    ]
+  },
+  {
+    "day": 66,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "SQL Injection Basics: How Unsanitized Queries Break",
+    "slug": "sql-injection-basics-how-unsanitized-queries-bre",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "What SQL does behind a login form",
+      "Error-based SQLi proof of concept"
+    ]
+  },
+  {
+    "day": 67,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "UNION-Based SQL Injection Step by Step",
+    "slug": "union-based-sql-injection-step-by-step",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Finding column count with ORDER BY",
+      "Extracting table names safely in labs"
+    ]
+  },
+  {
+    "day": 68,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Blind SQL Injection: Boolean & Time-Based Techniques",
+    "slug": "blind-sql-injection-boolean-time-based-technique",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Inferring true/false responses when errors are hidden",
+      "Using SLEEP() delays carefully"
+    ]
+  },
+  {
+    "day": 69,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Automating SQLi with sqlmap (After Manual Understanding)",
+    "slug": "automating-sqli-with-sqlmap-after-manual-underst",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Common sqlmap flags (-r, --dbs, --batch)",
+      "Why parameterized queries fix SQLi"
+    ]
+  },
+  {
+    "day": 70,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Cross-Site Scripting (XSS): Reflected XSS Explained",
+    "slug": "cross-site-scripting-xss-reflected-xss-explained",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Injecting scripts into URL parameters",
+      "Why browser context matters"
+    ]
+  },
+  {
+    "day": 71,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Stored XSS vs DOM-Based XSS & Defenses",
+    "slug": "stored-xss-vs-dom-based-xss-defenses",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Persistent payloads in comments/profiles",
+      "Output encoding and Content Security Policy (CSP)"
+    ]
+  },
+  {
+    "day": 72,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Directory Traversal & Local File Inclusion (LFI)",
+    "slug": "directory-traversal-local-file-inclusion-lfi",
+    "source_ref": "ROadmap.md Phase 3 / interview_qs",
+    "key_points": [
+      "../../etc/passwd path traversal",
+      "Bypassing naive ../ filters"
+    ]
+  },
+  {
+    "day": 73,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Remote File Inclusion (RFI) & Log Poisoning Concepts",
+    "slug": "remote-file-inclusion-rfi-log-poisoning-concepts",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Turning LFI into code execution in labs",
+      "Why allowlisting file paths prevents it"
+    ]
+  },
+  {
+    "day": 74,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "File Upload Vulnerabilities & Filter Bypasses",
+    "slug": "file-upload-vulnerabilities-filter-bypasses",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Extension checks vs MIME types vs magic bytes",
+      "Safe upload storage and renaming"
+    ]
+  },
+  {
+    "day": 75,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "OS Command Injection in Web Applications",
+    "slug": "os-command-injection-in-web-applications",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Chaining commands with ;, &&, |",
+      "Avoiding shell execution in backend code"
+    ]
+  },
+  {
+    "day": 76,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "IDOR & Broken Access Control (Vertical vs Horizontal)",
+    "slug": "idor-broken-access-control-vertical-vs-horizonta",
+    "source_ref": "ROadmap.md Phase 3 / DAYs/day 14",
+    "key_points": [
+      "Changing ?id=101 to ?id=102",
+      "Why access checks must happen server-side"
+    ]
+  },
+  {
+    "day": 77,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Cross-Site Request Forgery (CSRF) & SameSite Cookies",
+    "slug": "cross-site-request-forgery-csrf-samesite-cookies",
+    "source_ref": "ROadmap.md Phase 3 / interview_qs",
+    "key_points": [
+      "Forcing an authenticated browser to submit a request",
+      "How anti-CSRF tokens stop it"
+    ]
+  },
+  {
+    "day": 78,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Server-Side Request Forgery (SSRF) Explained",
+    "slug": "server-side-request-forgery-ssrf-explained",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Making the server fetch internal URLs",
+      "Cloud metadata risks (169.254.169.254)"
+    ]
+  },
+  {
+    "day": 79,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Authentication Flaws, Session Hijacking & Brute Force",
+    "slug": "authentication-flaws-session-hijacking-brute-for",
+    "source_ref": "ROadmap.md Phase 3 / interview_qs",
+    "key_points": [
+      "Session cookie security flags (HttpOnly, Secure)",
+      "Testing login rate limits with Hydra"
+    ]
+  },
+  {
+    "day": 80,
+    "phase": "Phase 3: Web App Hacking (OWASP)",
+    "title": "Business Logic Flaws in E-Commerce Flows",
+    "slug": "business-logic-flaws-in-e-commerce-flows",
+    "source_ref": "DAYs/day 14",
+    "key_points": [
+      "Negative quantities, coupon stacking, workflow skipping",
+      "Why automated scanners miss logic bugs"
+    ]
+  },
+  {
+    "day": 81,
+    "phase": "Phase 3: API Security",
+    "title": "REST vs GraphQL Basics for Security Testers",
+    "slug": "rest-vs-graphql-basics-for-security-testers",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "Reading OpenAPI/Swagger specs",
+      "GraphQL introspection queries"
+    ]
+  },
+  {
+    "day": 82,
+    "phase": "Phase 3: API Security",
+    "title": "BOLA (Broken Object Level Authorization) in APIs",
+    "slug": "bola-broken-object-level-authorization-in-apis",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "Why BOLA is #1 on OWASP API Top 10",
+      "Testing API endpoints in Postman & Burp"
+    ]
+  },
+  {
+    "day": 83,
+    "phase": "Phase 3: API Security",
+    "title": "JWT Attacks: Weak Secrets, alg:none & Token Claims",
+    "slug": "jwt-attacks-weak-secrets-alg-none-token-claims",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "Header.Payload.Signature anatomy",
+      "Using jwt_tool responsibly in labs"
+    ]
+  },
+  {
+    "day": 84,
+    "phase": "Phase 3: API Security",
+    "title": "API Endpoint Discovery with Kiterunner & Rate Limit Tests",
+    "slug": "api-endpoint-discovery-with-kiterunner-rate-limi",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "Discovering undocumented API routes",
+      "Testing mass assignment and rate limits"
+    ]
+  },
+  {
+    "day": 85,
+    "phase": "Phase 3: Password Attacks",
+    "title": "Hashing Algorithms: MD5, SHA-256, NTLM & bcrypt",
+    "slug": "hashing-algorithms-md5-sha-256-ntlm-bcrypt",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Fast hashes vs slow salted hashes",
+      "Identifying hash formats before cracking"
+    ]
+  },
+  {
+    "day": 86,
+    "phase": "Phase 3: Password Attacks",
+    "title": "Online Brute-Forcing with Hydra",
+    "slug": "online-brute-forcing-with-hydra",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Targeting SSH/FTP/HTTP login forms",
+      "Account lockout risks and ethics"
+    ]
+  },
+  {
+    "day": 87,
+    "phase": "Phase 3: Password Attacks",
+    "title": "Offline Password Cracking: Hashcat & John the Ripper",
+    "slug": "offline-password-cracking-hashcat-john-the-rippe",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Dictionary vs rule-based attacks with rockyou.txt",
+      "Why strong passphrases beat complex short passwords"
+    ]
+  },
+  {
+    "day": 88,
+    "phase": "Phase 3: Password Attacks",
+    "title": "Custom Wordlists with CeWL & Mentalist",
+    "slug": "custom-wordlists-with-cewl-mentalist",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Scraping company terms into wordlists",
+      "Generating realistic mutations"
+    ]
+  },
+  {
+    "day": 89,
+    "phase": "Phase 3: Wireless Security",
+    "title": "Wi-Fi Security Basics: 802.11 Frames & WPA2 Handshake",
+    "slug": "wi-fi-security-basics-802-11-frames-wpa2-handsha",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "4-way handshake overview",
+      "WPA2 vs WPA3 SAE protection"
+    ]
+  },
+  {
+    "day": 90,
+    "phase": "Phase 3: Wireless Security",
+    "title": "Wireless Auditing Tools: aircrack-ng, Wifite & Kismet",
+    "slug": "wireless-auditing-tools-aircrack-ng-wifite-kisme",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "Monitor mode and handshake capture concepts",
+      "Evil Twin and rogue AP awareness"
+    ]
+  },
+  {
+    "day": 91,
+    "phase": "Phase 3: Wireless Security",
+    "title": "Bluetooth (BLE) & RFID/NFC Risk Concepts",
+    "slug": "bluetooth-ble-rfid-nfc-risk-concepts",
+    "source_ref": "Master-Roadmap Tier 3",
+    "key_points": [
+      "Common physical/proximity attack surfaces",
+      "Protecting wireless enterprise networks"
+    ]
+  },
+  {
+    "day": 92,
+    "phase": "Phase 3: Exploitation & Initial Access",
+    "title": "File Transfers During Labs: Python HTTP, curl, certutil",
+    "slug": "file-transfers-during-labs-python-http-curl-cert",
+    "source_ref": "AI Help/roadmap",
+    "key_points": [
+      "Moving tools onto Linux and Windows lab targets",
+      "Verifying file integrity"
+    ]
+  },
+  {
+    "day": 93,
+    "phase": "Phase 3: Exploitation & Initial Access",
+    "title": "Phase 3 Checkpoint: Full Recon-to-Shell Lab Review",
+    "slug": "phase-3-checkpoint-full-recon-to-shell-lab-revie",
+    "source_ref": "ROadmap.md Phase 3",
+    "key_points": [
+      "Reviewing methodology across network + web labs"
+    ]
+  },
+  {
+    "day": 94,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Post-Exploitation Mindset: Enumerate Before Panicking",
+    "slug": "post-exploitation-mindset-enumerate-before-panic",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "What to check immediately after landing a shell",
+      "id, uname -a, env, sudo -l"
+    ]
+  },
+  {
+    "day": 95,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Linux PrivEsc Automation vs Manual: LinPEAS & LinEnum",
+    "slug": "linux-privesc-automation-vs-manual-linpeas-linen",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Running LinPEAS safely in labs",
+      "Reading highlighted red/yellow findings critically"
+    ]
+  },
+  {
+    "day": 96,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Abusing Sudo Misconfigurations & GTFOBins",
+    "slug": "abusing-sudo-misconfigurations-gtfobins",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "How sudo find or sudo vim leads to root",
+      "Fixing overly permissive sudoers rules"
+    ]
+  },
+  {
+    "day": 97,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "SUID & SGID Binary Abuse on Linux",
+    "slug": "suid-sgid-binary-abuse-on-linux",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Finding binaries with find / -perm -4000",
+      "Why custom SUID scripts are risky"
+    ]
+  },
+  {
+    "day": 98,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Exploiting Writable Cron Jobs & PATH Hijacking",
+    "slug": "exploiting-writable-cron-jobs-path-hijacking",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Checking /etc/crontab and timers",
+      "How relative paths in root cron jobs get abused"
+    ]
+  },
+  {
+    "day": 99,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Linux Capabilities, NFS Shares & Kernel Exploits",
+    "slug": "linux-capabilities-nfs-shares-kernel-exploits",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "cap_setuid concepts",
+      "Why kernel exploits are a last resort"
+    ]
+  },
+  {
+    "day": 100,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Windows PrivEsc Enumeration: WinPEAS & PowerUp",
+    "slug": "windows-privesc-enumeration-winpeas-powerup",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Checking systeminfo, whoami /priv, net users",
+      "Reading WinPEAS output systematically"
+    ]
+  },
+  {
+    "day": 101,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Unquoted Service Paths on Windows Explained",
+    "slug": "unquoted-service-paths-on-windows-explained",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Why C:\\Program Files\\My App\\svc.exe breaks without quotes",
+      "Checking folder write permissions"
+    ]
+  },
+  {
+    "day": 102,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Weak Service Permissions & AlwaysInstallElevated",
+    "slug": "weak-service-permissions-alwaysinstallelevated",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Modifying service binPath when misconfigured",
+      "Why AlwaysInstallElevated MSI policies are dangerous"
+    ]
+  },
+  {
+    "day": 103,
+    "phase": "Phase 4: Privilege Escalation",
+    "title": "Hunting Stored Credentials & Token Impersonation Basics",
+    "slug": "hunting-stored-credentials-token-impersonation-b",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Unattend.xml, Credential Manager, config files",
+      "SeImpersonatePrivilege and Potato concepts"
+    ]
+  },
+  {
+    "day": 104,
+    "phase": "Phase 4: Active Directory",
+    "title": "Mapping Active Directory Paths with BloodHound & SharpHound",
+    "slug": "mapping-active-directory-paths-with-bloodhound-s",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Collecting AD relationships",
+      "Reading shortest-path graphs to Domain Admin"
+    ]
+  },
+  {
+    "day": 105,
+    "phase": "Phase 4: Active Directory",
+    "title": "AS-REP Roasting Explained Without Confusion",
+    "slug": "as-rep-roasting-explained-without-confusion",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Accounts without Kerberos pre-authentication",
+      "How defenders disable it"
+    ]
+  },
+  {
+    "day": 106,
+    "phase": "Phase 4: Active Directory",
+    "title": "Kerberoasting: Service Accounts & TGS Tickets",
+    "slug": "kerberoasting-service-accounts-tgs-tickets",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Requesting TGS for SPN accounts",
+      "Why long random service passwords defeat it"
+    ]
+  },
+  {
+    "day": 107,
+    "phase": "Phase 4: Active Directory",
+    "title": "Pass-the-Hash (PtH) & Lateral Movement Basics",
+    "slug": "pass-the-hash-pth-lateral-movement-basics",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "Authenticating with an NTLM hash instead of plaintext",
+      "Credential Guard and network segmentation defenses"
+    ]
+  },
+  {
+    "day": 108,
+    "phase": "Phase 4: Active Directory",
+    "title": "AD Toolkit Intro: CrackMapExec / NetExec & Impacket",
+    "slug": "ad-toolkit-intro-crackmapexec-netexec-impacket",
+    "source_ref": "ROadmap.md Phase 4",
+    "key_points": [
+      "psexec.py, wmiexec.py, secretsdump.py overview",
+      "Checking SMB signing and local admin reuse"
+    ]
+  },
+  {
+    "day": 109,
+    "phase": "Phase 4: Active Directory",
+    "title": "Kerberos Delegation Attacks: Unconstrained & Constrained",
+    "slug": "kerberos-delegation-attacks-unconstrained-constr",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "How servers impersonate users",
+      "Resource-Based Constrained Delegation (RBCD) concept"
+    ]
+  },
+  {
+    "day": 110,
+    "phase": "Phase 4: Active Directory",
+    "title": "Golden Ticket vs Silver Ticket Attacks & Detection",
+    "slug": "golden-ticket-vs-silver-ticket-attacks-detection",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Forging TGT with krbtgt vs forging TGS",
+      "How SOCs spot abnormal ticket lifetimes"
+    ]
+  },
+  {
+    "day": 111,
+    "phase": "Phase 4: Active Directory",
+    "title": "DCSync & Mimikatz Concepts (Lab-Only & Defense)",
+    "slug": "dcsync-mimikatz-concepts-lab-only-defense",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Why replication rights equal full domain compromise",
+      "Monitoring Event ID 4662 and LSASS protection"
+    ]
+  },
+  {
+    "day": 112,
+    "phase": "Phase 4: Active Directory",
+    "title": "PowerView & Rubeus: Understanding AD Enumeration Tools",
+    "slug": "powerview-rubeus-understanding-ad-enumeration-to",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Querying domain trusts, ACLs, and sessions",
+      "How AMSI and script block logging catch them"
+    ]
+  },
+  {
+    "day": 113,
+    "phase": "Phase 4: Active Directory",
+    "title": "Active Directory Trusts Across Domains & Forests",
+    "slug": "active-directory-trusts-across-domains-forests",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Parent-child vs forest trusts",
+      "SID filtering and tiering models"
+    ]
+  },
+  {
+    "day": 114,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Command & Control (C2) Architecture Explained",
+    "slug": "command-control-c2-architecture-explained",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Beacons, listeners, stagers, and jitter",
+      "Cobalt Strike, Sliver, Havoc, Mythic overview"
+    ]
+  },
+  {
+    "day": 115,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "OPSEC Basics: Minimizing Noise & Knowing Your Logs",
+    "slug": "opsec-basics-minimizing-noise-knowing-your-logs",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Why noisy automated scans get caught fast",
+      "Connecting red actions to blue alerts"
+    ]
+  },
+  {
+    "day": 116,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "DNS Tunneling & Covert Exfiltration Concepts",
+    "slug": "dns-tunneling-covert-exfiltration-concepts",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Hiding data inside DNS queries",
+      "How DNS length/entropy monitoring catches it"
+    ]
+  },
+  {
+    "day": 117,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Living-off-the-Land Binaries (LOLBins) Concepts",
+    "slug": "living-off-the-land-binaries-lolbins-concepts",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Why attackers abuse built-in admin tools",
+      "Application allowlisting defenses"
+    ]
+  },
+  {
+    "day": 118,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Phase 4 Checkpoint: Linux/Windows PrivEsc & AD Chain Recap",
+    "slug": "phase-4-checkpoint-linux-windows-privesc-ad-chai",
+    "source_ref": "Master-Roadmap Tier 4",
+    "key_points": [
+      "Walking through a full end-to-end AD attack and defense story"
+    ]
+  },
+  {
+    "day": 119,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "AD Hardening Basics: Tiered Admin & Least Privilege",
+    "slug": "ad-hardening-basics-tiered-admin-least-privilege",
+    "source_ref": "Overview/Privilege_Escalation_AD_Exploitation_Guide.pdf",
+    "key_points": [
+      "Separating workstation admins from domain admins",
+      "Protecting krbtgt and service accounts"
+    ]
+  },
+  {
+    "day": 120,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Reviewing 100 Essential HTB & Pentest Tools (Part 1: Recon & Web)",
+    "slug": "reviewing-100-essential-htb-pentest-tools-part-1",
+    "source_ref": "htb_noob_to_omniscient_100_tools.md",
+    "key_points": [
+      "Grouping recon and web tools by when to use them",
+      "Avoiding tool overload"
+    ]
+  },
+  {
+    "day": 121,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Reviewing 100 Essential HTB & Pentest Tools (Part 2: Post-Exploit & AD)",
+    "slug": "reviewing-100-essential-htb-pentest-tools-part-2",
+    "source_ref": "htb_noob_to_omniscient_100_tools.md",
+    "key_points": [
+      "Picking the right tool for shells, transfers, and AD",
+      "Keeping a personal cheat sheet"
+    ]
+  },
+  {
+    "day": 122,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Troubleshooting Shells, Firewalls & Broken Exploits in Labs",
+    "slug": "troubleshooting-shells-firewalls-broken-exploits",
+    "source_ref": "ROadmap.md",
+    "key_points": [
+      "Checking IP, port, architecture, and encoding",
+      "Learning patience when exploits fail"
+    ]
+  },
+  {
+    "day": 123,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Documenting a Full Machine Compromise From Scratch",
+    "slug": "documenting-a-full-machine-compromise-from-scrat",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Writing clean recon -> foothold -> privesc -> remediation notes"
+    ]
+  },
+  {
+    "day": 124,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Mid-Journey Reflection: Days 1\u2013125 Lessons Learned",
+    "slug": "mid-journey-reflection-days-1-125-lessons-learne",
+    "source_ref": "Cybersec404",
+    "key_points": [
+      "Reviewing weak spots before diving into specialized domains"
+    ]
+  },
+  {
+    "day": 125,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Practice Drill: Explaining PrivEsc & AD to a Non-Tech Manager",
+    "slug": "practice-drill-explaining-privesc-ad-to-a-non-te",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Translating technical risk into business impact"
+    ]
+  },
+  {
+    "day": 126,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Practice Drill: Top 15 Networking & AD Interview Questions",
+    "slug": "practice-drill-top-15-networking-ad-interview-qu",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Answering clearly without memorizing buzzwords"
+    ]
+  },
+  {
+    "day": 127,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Lab Hygiene: Backing Up Notes & Cleaning Up VMs",
+    "slug": "lab-hygiene-backing-up-notes-cleaning-up-vms",
+    "source_ref": "ROadmap.md Phase 0",
+    "key_points": [
+      "Reverting snapshots and keeping Obsidian/GitHub tidy"
+    ]
+  },
+  {
+    "day": 128,
+    "phase": "Phase 4: Post-Exploitation",
+    "title": "Preparing for Tier 5: Specialized Attack Surfaces",
+    "slug": "preparing-for-tier-5-specialized-attack-surfaces",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Previewing mobile, cloud, CI/CD, binary, IoT, and AI security"
+    ]
+  },
+  {
+    "day": 129,
+    "phase": "Phase 5: Mobile Security",
+    "title": "Android App Architecture: APKs, Manifest & Intents",
+    "slug": "android-app-architecture-apks-manifest-intents",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Unzipping an APK to inspect AndroidManifest.xml",
+      "Exported activities and permissions"
+    ]
+  },
+  {
+    "day": 130,
+    "phase": "Phase 5: Mobile Security",
+    "title": "Static & Dynamic Android Analysis: MobSF, jadx & apktool",
+    "slug": "static-dynamic-android-analysis-mobsf-jadx-apkto",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Decompiling Java/Kotlin code with jadx",
+      "Spotting hardcoded API keys in mobile apps"
+    ]
+  },
+  {
+    "day": 131,
+    "phase": "Phase 5: Mobile Security",
+    "title": "Intercepting Mobile Traffic & Frida Basics",
+    "slug": "intercepting-mobile-traffic-frida-basics",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Burp Suite with an emulator",
+      "What SSL pinning is and how Frida hooks functions"
+    ]
+  },
+  {
+    "day": 132,
+    "phase": "Phase 5: Mobile Security",
+    "title": "OWASP Mobile Top 10 & iOS Testing Overview",
+    "slug": "owasp-mobile-top-10-ios-testing-overview",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Insecure local storage, weak crypto, improper platform usage"
+    ]
+  },
+  {
+    "day": 133,
+    "phase": "Phase 5: Cloud & Kubernetes",
+    "title": "Cloud Shared Responsibility Model & AWS IAM Basics",
+    "slug": "cloud-shared-responsibility-model-aws-iam-basics",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "What AWS secures vs what the customer secures",
+      "Over-permissive IAM roles and policies"
+    ]
+  },
+  {
+    "day": 134,
+    "phase": "Phase 5: Cloud & Kubernetes",
+    "title": "S3 Bucket Exposure, Security Groups & Cloud Metadata SSRF",
+    "slug": "s3-bucket-exposure-security-groups-cloud-metadat",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Public buckets and IMDSv1 vs IMDSv2",
+      "How SSRF steals temporary cloud creds"
+    ]
+  },
+  {
+    "day": 135,
+    "phase": "Phase 5: Cloud & Kubernetes",
+    "title": "Cloud Auditing Tools: ScoutSuite, Prowler & Pacu Concepts",
+    "slug": "cloud-auditing-tools-scoutsuite-prowler-pacu-con",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Scanning cloud accounts for misconfigs",
+      "Azure and GCP equivalents"
+    ]
+  },
+  {
+    "day": 136,
+    "phase": "Phase 5: Cloud & Kubernetes",
+    "title": "Container Security & Docker Escape Concepts",
+    "slug": "container-security-docker-escape-concepts",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Why --privileged containers and mounted Docker sockets are dangerous",
+      "Image scanning basics"
+    ]
+  },
+  {
+    "day": 137,
+    "phase": "Phase 5: Cloud & Kubernetes",
+    "title": "Kubernetes Security: RBAC, Kubelet & kube-bench/kube-hunter",
+    "slug": "kubernetes-security-rbac-kubelet-kube-bench-kube",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Misconfigured service accounts and cluster roles",
+      "Auditing clusters against CIS benchmarks"
+    ]
+  },
+  {
+    "day": 138,
+    "phase": "Phase 5: DevSecOps & Supply Chain",
+    "title": "CI/CD Pipeline Risks: Exposed Secrets & Poisoned Builds",
+    "slug": "ci-cd-pipeline-risks-exposed-secrets-poisoned-bu",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Why build servers hold the keys to production",
+      "Unsafe pull_request_target triggers"
+    ]
+  },
+  {
+    "day": 139,
+    "phase": "Phase 5: DevSecOps & Supply Chain",
+    "title": "Secrets Scanning in Git History: gitleaks & TruffleHog",
+    "slug": "secrets-scanning-in-git-history-gitleaks-truffle",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Why deleting a key in a later commit isn't enough",
+      "Pre-commit hooks for secrets"
+    ]
+  },
+  {
+    "day": 140,
+    "phase": "Phase 5: DevSecOps & Supply Chain",
+    "title": "Supply Chain Attacks: Dependency Confusion & Typosquatting",
+    "slug": "supply-chain-attacks-dependency-confusion-typosq",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Malicious npm/PyPI packages",
+      "Lockfiles and private registry scoping"
+    ]
+  },
+  {
+    "day": 141,
+    "phase": "Phase 5: DevSecOps & Supply Chain",
+    "title": "SAST vs DAST & Writing Simple Semgrep Rules",
+    "slug": "sast-vs-dast-writing-simple-semgrep-rules",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Scanning source code vs running apps",
+      "SLSA and Cosign artifact signing basics"
+    ]
+  },
+  {
+    "day": 142,
+    "phase": "Phase 5: Binary & Reversing",
+    "title": "How Memory Works: Stack, Heap & Registers (EIP/RIP)",
+    "slug": "how-memory-works-stack-heap-registers-eip-rip",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Simple picture of function calls on the stack",
+      "Why C/C++ buffer sizes matter"
+    ]
+  },
+  {
+    "day": 143,
+    "phase": "Phase 5: Binary & Reversing",
+    "title": "Stack Buffer Overflows & Modern Mitigations (ASLR, DEP, Canaries)",
+    "slug": "stack-buffer-overflows-modern-mitigations-aslr-d",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Overwriting return addresses conceptually",
+      "How OS defenses stop classic overflows"
+    ]
+  },
+  {
+    "day": 144,
+    "phase": "Phase 5: Binary & Reversing",
+    "title": "Reverse Engineering Intro: Ghidra, gdb & pwndbg",
+    "slug": "reverse-engineering-intro-ghidra-gdb-pwndbg",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Disassembling a small crackme binary",
+      "Reading strings and control flow"
+    ]
+  },
+  {
+    "day": 145,
+    "phase": "Phase 5: Binary & Reversing",
+    "title": "Format Strings, ROP Concepts & Fuzzing with AFL++/boofuzz",
+    "slug": "format-strings-rop-concepts-fuzzing-with-afl-boo",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "How automated fuzzers find real crashes",
+      "Why sanitizers help catch bugs"
+    ]
+  },
+  {
+    "day": 146,
+    "phase": "Phase 5: Exploit & Malware Concepts",
+    "title": "Reading Public Exploit Code & AV/EDR Evasion Concepts",
+    "slug": "reading-public-exploit-code-av-edr-evasion-conce",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Signature vs behavioral detection",
+      "Why defenders watch process trees"
+    ]
+  },
+  {
+    "day": 147,
+    "phase": "Phase 5: IoT & Hardware",
+    "title": "IoT Security & Firmware Analysis with binwalk",
+    "slug": "iot-security-firmware-analysis-with-binwalk",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Default passwords and hardcoded backdoors",
+      "Extracting squashfs filesystems from firmware"
+    ]
+  },
+  {
+    "day": 148,
+    "phase": "Phase 5: IoT & Hardware",
+    "title": "Hardware Debugging (UART/JTAG) & OT/ICS Awareness",
+    "slug": "hardware-debugging-uart-jtag-ot-ics-awareness",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Why industrial systems (Modbus/SCADA) prioritize uptime and safety",
+      "Difference between IT and OT security"
+    ]
+  },
+  {
+    "day": 149,
+    "phase": "Phase 5: AI & Agentic Security",
+    "title": "OWASP Top 10 for LLM Applications: Prompt Injection",
+    "slug": "owasp-top-10-for-llm-applications-prompt-injecti",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Direct vs indirect prompt injection",
+      "Why LLMs mix instructions and untrusted data"
+    ]
+  },
+  {
+    "day": 150,
+    "phase": "Phase 5: AI & Agentic Security",
+    "title": "MITRE ATLAS, Data Poisoning & Model Supply Chain Risks",
+    "slug": "mitre-atlas-data-poisoning-model-supply-chain-ri",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Adversarial ML threats mapped in ATLAS",
+      "Untrusted model weights and pickle risks"
+    ]
+  },
+  {
+    "day": 151,
+    "phase": "Phase 5: AI & Agentic Security",
+    "title": "AI Red-Teaming Tools & Agentic/MCP Security Risks",
+    "slug": "ai-red-teaming-tools-agentic-mcp-security-risks",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "PyRIT, Garak, LLM Guard overview",
+      "Tool poisoning and least privilege for AI agents"
+    ]
+  },
+  {
+    "day": 152,
+    "phase": "Phase 5: Specialized Review",
+    "title": "Comparing Attack Surfaces: Web vs Cloud vs AD vs AI",
+    "slug": "comparing-attack-surfaces-web-vs-cloud-vs-ad-vs",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Picking one or two areas to go deeper in later"
+    ]
+  },
+  {
+    "day": 153,
+    "phase": "Phase 5: Specialized Review",
+    "title": "Phase 5 Checkpoint: Identifying One Vulnerability Class per Domain",
+    "slug": "phase-5-checkpoint-identifying-one-vulnerability",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Quick self-quiz across Mobile, Cloud, CI/CD, Binary, and AI"
+    ]
+  },
+  {
+    "day": 154,
+    "phase": "Phase 5: Specialized Review",
+    "title": "Building a Home DevSecOps Mini-Lab Checklist",
+    "slug": "building-a-home-devsecops-mini-lab-checklist",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Running Semgrep and gitleaks on my own sample code"
+    ]
+  },
+  {
+    "day": 155,
+    "phase": "Phase 5: Specialized Review",
+    "title": "Reviewing Real-World Cloud & Supply Chain Breach Lessons",
+    "slug": "reviewing-real-world-cloud-supply-chain-breach-l",
+    "source_ref": "Master-Roadmap Tier 5",
+    "key_points": [
+      "Common root causes: leaked tokens and misconfigured IAM"
+    ]
+  },
+  {
+    "day": 156,
+    "phase": "Phase 5: Specialized Review",
+    "title": "Understanding Zero-Day vs Known CVE Lifecycle",
+    "slug": "understanding-zero-day-vs-known-cve-lifecycle",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Disclosure, CVE assignment, patching, and virtual patching"
+    ]
+  },
+  {
+    "day": 157,
+    "phase": "Phase 5: Specialized Review",
+    "title": "Understanding Honeypots & Deception Technologies",
+    "slug": "understanding-honeypots-deception-technologies",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "How canary tokens and honeypots catch attackers early"
+    ]
+  },
+  {
+    "day": 158,
+    "phase": "Phase 5: Specialized Review",
+    "title": "GDPR, Compliance & Privacy Basics for Security Engineers",
+    "slug": "gdpr-compliance-privacy-basics-for-security-engi",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Why legal compliance shapes security controls"
+    ]
+  },
+  {
+    "day": 159,
+    "phase": "Phase 6: Scripting & Automation",
+    "title": "Python for Security: Writing a Clean Port Scanner",
+    "slug": "python-for-security-writing-a-clean-port-scanner",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Using Python's socket module",
+      "Adding timeouts and error handling"
+    ]
+  },
+  {
+    "day": 160,
+    "phase": "Phase 6: Scripting & Automation",
+    "title": "Python for Security: Calling APIs & Parsing JSON/XML",
+    "slug": "python-for-security-calling-apis-parsing-json-xm",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Automating Nmap XML or CVE API parsing",
+      "Writing reusable helper scripts"
+    ]
+  },
+  {
+    "day": 161,
+    "phase": "Phase 6: Scripting & Automation",
+    "title": "Bash & PowerShell Scripting for Repetitive Recon",
+    "slug": "bash-powershell-scripting-for-repetitive-recon",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Automating domain checks and log filtering",
+      "Making scripts readable for others"
+    ]
+  },
+  {
+    "day": 162,
+    "phase": "Phase 6: Documentation & Reporting",
+    "title": "Writing an Executive Summary for Non-Technical Leaders",
+    "slug": "writing-an-executive-summary-for-non-technical-l",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Explaining risk without scary jargon",
+      "Connecting findings to business impact"
+    ]
+  },
+  {
+    "day": 163,
+    "phase": "Phase 6: Documentation & Reporting",
+    "title": "Writing Reproducible Vulnerability Reports & PoCs",
+    "slug": "writing-reproducible-vulnerability-reports-pocs",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Steps to reproduce, impact, severity rating, clear fix"
+    ]
+  },
+  {
+    "day": 164,
+    "phase": "Phase 6: Documentation & Reporting",
+    "title": "Applying STRIDE/DREAD to Justify Severity Ratings",
+    "slug": "applying-stride-dread-to-justify-severity-rating",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Moving from 'gut feeling High' to defensible risk ratings"
+    ]
+  },
+  {
+    "day": 165,
+    "phase": "Phase 6: Social Engineering Awareness",
+    "title": "Phishing Simulations, Pretexting & Awareness Training",
+    "slug": "phishing-simulations-pretexting-awareness-traini",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "How Gophish works in authorized tests",
+      "Why blame-free security culture works best"
+    ]
+  },
+  {
+    "day": 166,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "How a SOC Analyst Works: Tier 1, Tier 2, Tier 3",
+    "slug": "how-a-soc-analyst-works-tier-1-tier-2-tier-3",
+    "source_ref": "roadmap basic Stage 4 / interview_qs",
+    "key_points": [
+      "Alert triage, false positives vs true positives",
+      "Escalation workflows"
+    ]
+  },
+  {
+    "day": 167,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "SIEM Basics: Log Ingestion, Correlation & Wazuh/Splunk",
+    "slug": "siem-basics-log-ingestion-correlation-wazuh-splu",
+    "source_ref": "roadmap basic Stage 4 / Master-Roadmap Tier 6",
+    "key_points": [
+      "Centralizing logs from endpoints and firewalls",
+      "Writing basic Splunk SPL searches"
+    ]
+  },
+  {
+    "day": 168,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Critical Windows Event IDs: 4624, 4625, 4688 & More",
+    "slug": "critical-windows-event-ids-4624-4625-4688-more",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Tracking successful logins, failed logins, and new processes",
+      "Seeing my own attacks in the logs"
+    ]
+  },
+  {
+    "day": 169,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "IDS vs IPS & Network Detection with Zeek and Suricata",
+    "slug": "ids-vs-ips-network-detection-with-zeek-and-suric",
+    "source_ref": "interview_qs / Master-Roadmap Tier 6",
+    "key_points": [
+      "Alerting vs blocking inline",
+      "Spotting beaconing and scans in network logs"
+    ]
+  },
+  {
+    "day": 170,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Endpoint Security: Antivirus vs EDR Behavior Monitoring",
+    "slug": "endpoint-security-antivirus-vs-edr-behavior-moni",
+    "source_ref": "interview_qs / Master-Roadmap Tier 6",
+    "key_points": [
+      "Why EDR watches process ancestry and memory",
+      "Responding to suspicious PowerShell"
+    ]
+  },
+  {
+    "day": 171,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Firewalls, Network Segmentation & Secure Baselines",
+    "slug": "firewalls-network-segmentation-secure-baselines",
+    "source_ref": "roadmap basic Stage 4 / interview_qs",
+    "key_points": [
+      "Reducing blast radius with segmentation",
+      "CIS benchmarks and patch management"
+    ]
+  },
+  {
+    "day": 172,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Purple Teaming: Red and Blue Working Together",
+    "slug": "purple-teaming-red-and-blue-working-together",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Testing detections live alongside defenders",
+      "Turning pentest findings into SIEM rules"
+    ]
+  },
+  {
+    "day": 173,
+    "phase": "Phase 6: Forensics & Incident Response",
+    "title": "Incident Response Lifecycle (NIST PICERL)",
+    "slug": "incident-response-lifecycle-nist-picerl",
+    "source_ref": "roadmap basic Stage 4 / interview_qs",
+    "key_points": [
+      "Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned"
+    ]
+  },
+  {
+    "day": 174,
+    "phase": "Phase 6: Forensics & Incident Response",
+    "title": "Triaging a Phishing Incident Step by Step",
+    "slug": "triaging-a-phishing-incident-step-by-step",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Checking email headers, links, attachments, and affected users",
+      "Resetting sessions and blocking IOCs"
+    ]
+  },
+  {
+    "day": 175,
+    "phase": "Phase 6: Forensics & Incident Response",
+    "title": "Analyzing Auth Logs & Web Server Logs for IOCs",
+    "slug": "analyzing-auth-logs-web-server-logs-for-iocs",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Spotting brute force in /var/log/auth.log",
+      "Spotting SQLi/LFI probes in Nginx/Apache logs"
+    ]
+  },
+  {
+    "day": 176,
+    "phase": "Phase 6: Forensics & Incident Response",
+    "title": "Digital Forensics Basics & Chain of Custody",
+    "slug": "digital-forensics-basics-chain-of-custody",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Why evidence integrity and hashing matter",
+      "Memory vs disk acquisition basics"
+    ]
+  },
+  {
+    "day": 177,
+    "phase": "Phase 6: Forensics & Incident Response",
+    "title": "Threat Intelligence & Malware Sandboxing (Any.run)",
+    "slug": "threat-intelligence-malware-sandboxing-any-run",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Indicators of Compromise: hashes, IPs, domains",
+      "Watching safe sandbox reports"
+    ]
+  },
+  {
+    "day": 178,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Vulnerability Assessment vs Penetration Test Explained",
+    "slug": "vulnerability-assessment-vs-penetration-test-exp",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Breadth vs depth",
+      "When a company needs each one"
+    ]
+  },
+  {
+    "day": 179,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "How to Secure Legacy Systems That Cannot Be Patched",
+    "slug": "how-to-secure-legacy-systems-that-cannot-be-patc",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Virtual patching, network isolation, strict allowlists"
+    ]
+  },
+  {
+    "day": 180,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Distinguishing Malware vs Hardware Slowness on a PC",
+    "slug": "distinguishing-malware-vs-hardware-slowness-on-a",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Checking CPU/disk spikes, startup items, network connections"
+    ]
+  },
+  {
+    "day": 181,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "First Three Steps When Your Own Account Is Compromised",
+    "slug": "first-three-steps-when-your-own-account-is-compr",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Revoke sessions/reset password, check MFA/rules, review login logs"
+    ]
+  },
+  {
+    "day": 182,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Handling Risk Acceptance & Patch Downtime Conflicts",
+    "slug": "handling-risk-acceptance-patch-downtime-conflict",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Compensating controls and maintenance windows"
+    ]
+  },
+  {
+    "day": 183,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Operating Systems Recap: Kali Linux vs Parrot OS",
+    "slug": "operating-systems-recap-kali-linux-vs-parrot-os",
+    "source_ref": "ROadmap.md Phase 5",
+    "key_points": [
+      "Keeping lab tools organized and updated"
+    ]
+  },
+  {
+    "day": 184,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Phase 6 Checkpoint: Red + Blue Full-Picture Review",
+    "slug": "phase-6-checkpoint-red-blue-full-picture-review",
+    "source_ref": "Master-Roadmap Tier 6",
+    "key_points": [
+      "Connecting every attack I learned to how a defender detects it"
+    ]
+  },
+  {
+    "day": 185,
+    "phase": "Phase 6: Defensive & Blue Team",
+    "title": "Building a Polished Sample Vulnerability Report",
+    "slug": "building-a-polished-sample-vulnerability-report",
+    "source_ref": "ROadmap.md Phase 6",
+    "key_points": [
+      "Structuring a client-ready portfolio report"
+    ]
+  },
+  {
+    "day": 186,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Reproducing & Understanding a Recent Real-World CVE",
+    "slug": "reproducing-understanding-a-recent-real-world-cv",
+    "source_ref": "Master-Roadmap Tier 7",
+    "key_points": [
+      "Reading a CVE advisory and understanding the root cause"
+    ]
+  },
+  {
+    "day": 187,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "CTF Strategy: Approaching Unknown Challenges Methodically",
+    "slug": "ctf-strategy-approaching-unknown-challenges-meth",
+    "source_ref": "Master-Roadmap Tier 7",
+    "key_points": [
+      "Time-boxing, reading hints wisely, taking notes"
+    ]
+  },
+  {
+    "day": 188,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Contributing to Open Source & Sharing Clean Writeups",
+    "slug": "contributing-to-open-source-sharing-clean-writeu",
+    "source_ref": "Master-Roadmap Tier 7",
+    "key_points": [
+      "Writing helpful READMEs and reproducible lab notes"
+    ]
+  },
+  {
+    "day": 189,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Choosing a Specialization & Certification Path (Sec+ / eJPT / OSCP)",
+    "slug": "choosing-a-specialization-certification-path-sec",
+    "source_ref": "ROadmap.md Phase 6 / roadmap basic",
+    "key_points": [
+      "Matching certs to budget and target roles"
+    ]
+  },
+  {
+    "day": 190,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Rebuilding a Cybersecurity Resume Around Labs & Projects",
+    "slug": "rebuilding-a-cybersecurity-resume-around-labs-pr",
+    "source_ref": "ROadmap.md Phase 6",
+    "key_points": [
+      "Framing TryHackMe/HTB, scripts, and writeups with impact"
+    ]
+  },
+  {
+    "day": 191,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Optimizing LinkedIn & Networking Without Spam",
+    "slug": "optimizing-linkedin-networking-without-spam",
+    "source_ref": "ROadmap.md Phase 6-7",
+    "key_points": [
+      "Sharing genuine learning posts and connecting respectfully"
+    ]
+  },
+  {
+    "day": 192,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Mock Interview Drill 1: Core Security & CIA Questions",
+    "slug": "mock-interview-drill-1-core-security-cia-questio",
+    "source_ref": "Overview/Cybersecurity_Internship_200_Interview_Questions.pdf",
+    "key_points": [
+      "Practicing crisp 60-second answers in plain English"
+    ]
+  },
+  {
+    "day": 193,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Mock Interview Drill 2: Networking, Ports, TCP/UDP & DNS",
+    "slug": "mock-interview-drill-2-networking-ports-tcp-udp",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Explaining packets and protocols without notes"
+    ]
+  },
+  {
+    "day": 194,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Mock Interview Drill 3: Web Hacking & OWASP Top 10",
+    "slug": "mock-interview-drill-3-web-hacking-owasp-top-10",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Walking through SQLi, XSS, CSRF, IDOR, and fixes"
+    ]
+  },
+  {
+    "day": 195,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Mock Interview Drill 4: Linux, Windows & Active Directory",
+    "slug": "mock-interview-drill-4-linux-windows-active-dire",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Explaining permissions, PrivEsc, and Kerberoasting clearly"
+    ]
+  },
+  {
+    "day": 196,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Mock Interview Drill 5: Incident Response & Scenario Questions",
+    "slug": "mock-interview-drill-5-incident-response-scenari",
+    "source_ref": "interview_qs",
+    "key_points": [
+      "Handling triage, unauthorized test requests, and pressure"
+    ]
+  },
+  {
+    "day": 197,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Mock Interview Drill 6: Behavioral & 'Why Cybersecurity?' Story",
+    "slug": "mock-interview-drill-6-behavioral-why-cybersecur",
+    "source_ref": "ROadmap.md Phase 7 / interview_qs",
+    "key_points": [
+      "Sharing honest curiosity, consistency, and what I built"
+    ]
+  },
+  {
+    "day": 198,
+    "phase": "Phase 7: Interview Prep",
+    "title": "Walking Through My Top 3 Lab Boxes Out Loud",
+    "slug": "walking-through-my-top-3-lab-boxes-out-loud",
+    "source_ref": "ROadmap.md Phase 7",
+    "key_points": [
+      "Explaining methodology step-by-step unscripted"
+    ]
+  },
+  {
+    "day": 199,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Bug Bounty Basics: Reading Scope & Writing Valid Reports",
+    "slug": "bug-bounty-basics-reading-scope-writing-valid-re",
+    "source_ref": "ROadmap.md Phase 7",
+    "key_points": [
+      "Quality over quantity on HackerOne/Bugcrowd"
+    ]
+  },
+  {
+    "day": 200,
+    "phase": "Phase 7: Portfolio & Career",
+    "title": "Day 200 Retrospective: 200 Days of Showing Up & Next Steps",
+    "slug": "day-200-retrospective-200-days-of-showing-up-nex",
+    "source_ref": "Cybersec404",
+    "key_points": [
+      "Looking back at Day 1 to Day 200 and planning the next milestone"
+    ]
+  }
+]
